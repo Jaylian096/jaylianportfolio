@@ -597,3 +597,8 @@ body,
     transition: none !important;
   }
 }
+
+/* Hero photo framing */
+.hero img {
+  object-position: 55% 60%;
+}
