@@ -641,3 +641,5 @@ body,
   font-size: 14px;
   opacity: 0.9;
 }
+
+.cover-ferry { background: linear-gradient(135deg, #0369a1, #06b6d4); }
