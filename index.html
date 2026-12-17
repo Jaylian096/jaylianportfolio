@@ -5,10 +5,11 @@
   <meta charset="utf-8">
   <meta content="width=device-width, initial-scale=1.0" name="viewport">
   <title>Jaylian C. Bacolod | IT Student &amp; Web / IoT Developer</title>
+  <meta name="claude:search" content="Dark editorial personal portfolio for an IT student with a giant name hero over a motorcycle photo, a tools marquee, framed stat and skill cards, resume, filterable project cards with screenshots and Visit site buttons, and a contact form. Similar to a creative studio portfolio template.">
   <meta name="description" content="Portfolio of Jaylian C. Bacolod, a BSIT student at Madridejos Community College building web systems and IoT projects like MediFlow, an IoT IV fluid monitoring system.">
   <meta name="keywords" content="Jaylian Bacolod, portfolio, BSIT, web developer, IoT, ESP32, PHP, Madridejos, Cebu">
   <meta name="author" content="Jaylian C. Bacolod">
-  <meta name="theme-color" content="#040b14">
+  <meta name="theme-color" content="#000000">
 
   <!-- Social sharing preview -->
   <meta property="og:type" content="website">
@@ -34,13 +35,11 @@
   <!-- Main CSS Files -->
   <link href="assets/css/main.css" rel="stylesheet">
   <link href="assets/css/enhance.css" rel="stylesheet">
-
-  <!-- Apply saved theme before paint (avoids a flash) -->
-  <script>
-    try { if (localStorage.getItem('theme') === 'dark') document.documentElement.classList.add('theme-dark'); } catch (e) {}
-  </script>
+  <link href="assets/css/elvara.css" rel="stylesheet">
 
   <!-- Based on the iPortfolio template by BootstrapMade (https://bootstrapmade.com/license/) -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Zalando+Sans:wght@400;500&display=swap" rel="stylesheet">
 </head>
 
 <body class="index-page">
@@ -79,10 +78,6 @@
       </ul>
     </nav>
 
-    <button class="theme-toggle" type="button" aria-label="Toggle dark mode">
-      <i class="bi bi-moon-stars"></i><span>Dark mode</span>
-    </button>
-
   </header>
 
   <main class="main">
@@ -92,19 +87,35 @@
 
       <img src="assets/img/bg.jpg" alt="" data-aos="fade-in">
 
-      <div class="container" data-aos="fade-up" data-aos-delay="100">
-        <span class="hero-badge"><i class="bi bi-circle-fill"></i> Open to internships &amp; projects</span>
-        <h2>Jaylian C. Bacolod</h2>
-        <p>I'm <span class="typed" data-typed-items="an IT Student, a Web Developer, an IoT Builder, a Future Software Engineer"></span></p>
+      <div class="container hero-inner">
+        <p class="hero-kick">IT Student Portfolio · Madridejos, Cebu</p>
+        <h2 class="hero-name"><span>Jaylian<sup>®</sup></span></h2>
+        <div class="hero-sub">
+          <div>
+            <p class="hero-tag">Building Web Systems &amp; IoT Solutions</p>
+            <p class="hero-typed">I'm <span class="typed" data-typed-items="an IT Student, a Web Developer, an IoT Builder, a Future Software Engineer"></span></p>
+          </div>
+          <div class="hero-disc">
+            <p><span>(01)</span>Web Development</p>
+            <p><span>(02)</span>IoT Systems</p>
+            <p><span>(03)</span>Database Design</p>
+            <p><span>(04)</span>Mobile Apps</p>
+          </div>
+        </div>
         <div class="hero-actions">
-          <a href="#projects" class="btn-hero primary"><i class="bi bi-grid"></i> View my projects</a>
-          <a href="#contact" class="btn-hero ghost"><i class="bi bi-send"></i> Get in touch</a>
+          <a href="#projects" class="btn-hero primary">View my work <i class="bi bi-arrow-down-right"></i></a>
+          <a href="#contact" class="btn-hero ghost">Get in touch</a>
         </div>
       </div>
 
       <a href="#about" class="scroll-cue" aria-label="Scroll down"><i class="bi bi-chevron-double-down"></i></a>
 
     </section><!-- /Hero Section -->
+
+    <section class="mq" aria-label="Tools I build with">
+      <p>Tools I Build With</p>
+      <div class="mq-track"><div class="mq-row"><span>ESP32</span><span>PHP</span><span>MySQL</span><span>JavaScript</span><span>Java</span><span>HTML &amp; CSS</span><span>Arduino IDE</span><span>Apache Cordova</span><span>Node.js</span><span>Chart.js</span><span>Bootstrap</span><span>Git &amp; GitHub</span><span>XAMPP</span><span>VS Code</span></div><div class="mq-row" aria-hidden="true"><span>ESP32</span><span>PHP</span><span>MySQL</span><span>JavaScript</span><span>Java</span><span>HTML &amp; CSS</span><span>Arduino IDE</span><span>Apache Cordova</span><span>Node.js</span><span>Chart.js</span><span>Bootstrap</span><span>Git &amp; GitHub</span><span>XAMPP</span><span>VS Code</span></div></div>
+    </section>
 
     <!-- About Section -->
     <section id="about" class="about section">
@@ -168,7 +179,7 @@
           <div class="col-6 col-lg-3" data-aos="fade-up" data-aos-delay="200">
             <div class="stat-card">
               <i class="bi bi-kanban"></i>
-              <span data-purecounter-start="0" data-purecounter-end="5" data-purecounter-duration="1" class="purecounter">5</span>
+              <span data-purecounter-start="0" data-purecounter-end="4" data-purecounter-duration="1" class="purecounter">4</span>
               <p>Featured projects</p>
             </div>
           </div>
@@ -361,6 +372,7 @@
           <div class="col-lg-6 project-item" data-category="iot web" data-aos="fade-up" data-aos-delay="100">
             <article class="project-card featured">
               <div class="project-cover cover-mediflow">
+                <img class="shot" src="assets/img/mediflow.jpg" alt="MediFlow dashboard screenshot" loading="lazy">
                 <i class="bi bi-droplet-half"></i>
                 <span class="project-tag">Capstone · Featured</span>
               </div>
@@ -386,6 +398,7 @@
           <div class="col-lg-6 project-item" data-category="web mobile" data-aos="fade-up" data-aos-delay="200">
             <article class="project-card">
               <div class="project-cover cover-ferry">
+                <img class="shot" src="assets/img/ferry.jpg" alt="Bantayan Ferry website screenshot" loading="lazy">
                 <i class="bi bi-water"></i>
                 <span class="project-tag">Mobile + Web</span>
               </div>
@@ -413,6 +426,7 @@
           <div class="col-lg-6 project-item" data-category="web" data-aos="fade-up" data-aos-delay="200">
             <article class="project-card">
               <div class="project-cover cover-yeng">
+                <img class="shot" src="assets/img/yeng.jpg" alt="Yeng Lavitoria website screenshot" loading="lazy">
                 <i class="bi bi-stars"></i>
                 <span class="project-tag">Internship</span>
               </div>
@@ -450,31 +464,6 @@
                 </p>
                 <div class="chips small">
                   <span>Java</span><span>OOP Basics</span><span>Logic</span>
-                </div>
-              </div>
-            </article>
-          </div>
-
-          <!-- This portfolio -->
-          <div class="col-lg-6 project-item" data-category="web" data-aos="fade-up" data-aos-delay="200">
-            <article class="project-card">
-              <div class="project-cover cover-portfolio">
-                <i class="bi bi-person-badge"></i>
-                <span class="project-tag">Personal</span>
-              </div>
-              <div class="project-body">
-                <h3>Personal Portfolio</h3>
-                <p class="project-sub">This website</p>
-                <p>
-                  A responsive portfolio with dark mode, project filtering and scroll animations, built with
-                  HTML, CSS and JavaScript and kept up to date as I learn.
-                </p>
-                <div class="chips small">
-                  <span>HTML</span><span>CSS</span><span>JavaScript</span><span>Bootstrap</span>
-                </div>
-                <div class="project-links">
-                  <a class="visit" href="https://jaylian096.github.io/jaylianportfolio/" target="_blank" rel="noopener"><i class="bi bi-box-arrow-up-right"></i> Visit site</a>
-                  <a href="https://github.com/Jaylian096/jaylianportfolio" target="_blank" rel="noopener"><i class="bi bi-github"></i> Code</a>
                 </div>
               </div>
             </article>
@@ -591,6 +580,7 @@
 
   <footer id="footer" class="footer position-relative light-background">
     <div class="container">
+      <div class="footer-word">Jaylian<sup>®</sup></div>
       <div class="copyright text-center">
         <p>© <span id="year">2026</span> <strong class="px-1 sitename">Jaylian C. Bacolod</strong> All rights reserved.</p>
       </div>
@@ -615,6 +605,7 @@
   <!-- Main JS Files -->
   <script src="assets/js/main.js"></script>
   <script src="assets/js/enhance.js"></script>
+  <script src="assets/js/elvara.js"></script>
 
 </body>
 
